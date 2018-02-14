@@ -8,7 +8,8 @@
 
 ### Object Mode(오브젝트 모드)
 ***
-###Insert Animation key frame (해당 프레임에 애니메이션 키 넣기)
+### Insert Animation key frame (해당 프레임에 애니메이션 키 넣기)
+
 I
 
 
