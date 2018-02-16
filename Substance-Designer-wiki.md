@@ -1,5 +1,3 @@
-[[File:Logo Text Final.png|center|240px]]
-
 ***
 # Substance Designer wiki
 
