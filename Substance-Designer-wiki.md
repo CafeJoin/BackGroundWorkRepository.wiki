@@ -13,6 +13,11 @@ Space Bar : 확대 토글.
 ### 그래프
 Shift + Alt : 노드연결 변형.
 ***
+## Nodes Reference
+### Atomic Nodes
+* Blend Node : https://support.allegorithmic.com/documentation/display/SDDOC/Blending+modes+description
+
+***
 ## 유용한 사이트
 Substance Designer 관련 다양한 소스 : https://share.allegorithmic.com/
 ***
