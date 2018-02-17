@@ -17,11 +17,10 @@ Shift + Alt : 노드연결 변형.
 ### Atomic Nodes
 * Blend Node : 
 https://support.allegorithmic.com/documentation/display/SDDOC/Blending+modes+description
-* Allegorithmic Site : 
-https://tutorials.allegorithmic.com/
 ***
 ## 유용한 사이트
-Substance Designer 관련 다양한 소스 : https://share.allegorithmic.com/
+* Substance Designer 관련 다양한 소스 : https://share.allegorithmic.com/
+* Allgorithmic 사이트 : https://tutorials.allegorithmic.com/
 ***
 ## 성능 최적화 지침
 물질이 복잡할수록 더 많은 처리 능력이 필요합니다. 따라서 물질은 복잡성과 렌더링 속도 사이의 균형을 유지해야합니다. 게임과 같은 실시간 그래픽 응용 프로그램에서 사용되는 경우 특히 중요합니다.
