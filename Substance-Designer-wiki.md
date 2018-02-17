@@ -17,7 +17,7 @@ Shift + Alt : 노드연결 변형.
 ### Atomic Nodes
 * Blend Node : 
 https://support.allegorithmic.com/documentation/display/SDDOC/Blending+modes+description
-* Allegorithmic Site
+* Allegorithmic Site : 
 https://tutorials.allegorithmic.com/
 ***
 ## 유용한 사이트
